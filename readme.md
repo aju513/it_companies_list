@@ -6,22 +6,6 @@ For **detailed company profiles, descriptions, and career opportunities**, visit
 
 👉 https://itcompaniesnepal.com
 
----
-
-# Dataset
-
-The dataset includes:
-
-| Field | Description |
-|------|-------------|
-| id | Unique company ID |
-| name | Company name |
-| website | Official company website |
-
-Currently the dataset contains **499 IT and tech-related companies**.
-
----
-
 # List of IT Companies in Nepal
 
 | Company | Website |
